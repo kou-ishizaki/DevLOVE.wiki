@@ -17,14 +17,16 @@
   Community → Circle    → Scalable(Relation)    → Army  
   Comity    → Hierarchy → Unscalable(Diplomacy) → Navy
 
->考えてる事２　EngineeringとDesign  
+>考えてる事２　EngineeringとDesign
+
  Engineering → Incremental(部分を見る) → 出来る出来ない  
   Business＜やるやらない＞  
  Design      → Iterative　(全体を見る) → わかるわからない
 
 [この辺とか→](http://blog.guildworks.jp/2014/09/19/modeling/)
 
->気付き1  
+>気付き1
+
 1.CommunityとComityや、EngineeringとDesignと2つの領域を越境する事が大事と感じた。（ドチラからでも）  
 2.また、全体を俯瞰して見る目がどうしても必要になると感じた。
 
@@ -37,8 +39,10 @@
 
 #####【仮説】  2割（デザイン）を知っておく事で、8割の成果を出す事も出来るんじゃないかな？
 
->気付き2  
+>気付き2
+
 #####<ジブンのフィールド>を認識しつつ、<相手のフィールド>を知る
+
 
 
 ###### ★こしばとしあきさん★
