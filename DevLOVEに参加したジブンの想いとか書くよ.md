@@ -28,5 +28,6 @@
 
  Design      → Iterative　(全体を見る) → わかるわからない
 
+[この辺とか→]http://blog.guildworks.jp/2014/09/19/modeling/
 
 >考えてる事２　UserとDeveloper
