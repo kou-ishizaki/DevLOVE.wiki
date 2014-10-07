@@ -6,13 +6,14 @@
 
 ###### ★ちゃちゃきさん★
 
->仕事・コミュニティ・学びの「間」の話
+>**仕事・コミュニティ・学びの「間」の話**
 
 ・コミュニティの裏方として活動される
 
 ・2014ギルドワークス　→　リモートワーク開始
 
->考えてる事　『間』  
+>考えてる事　『間』
+
 ・CommunityとComity  
   Community → Circle    → Scalable(Relation)    → Army  
   Comity    → Hierarchy → Unscalable(Diplomacy) → Navy
