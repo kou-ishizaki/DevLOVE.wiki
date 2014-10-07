@@ -8,29 +8,24 @@
 
 >仕事・コミュニティ・学びの「間」の話
 
-・コミュニティの裏方
+・コミュニティの裏方として活動される
 
-・2014ギルドワークス　→　リモートワークか。。。
+・2014ギルドワークス　→　リモートワーク開始
 
 >考えてる事　『間』
-・CommunityとComity
-
-  Community → Circle    → Scalable(Relation)    → Army
-
+・CommunityとComity  
+  Community → Circle    → Scalable(Relation)    → Army  
   Comity    → Hierarchy → Unscalable(Diplomacy) → Navy
 
+*気付き
 
->考えてる事２　EngineeringとDesign
-
- Engineering → Incremental(部分を見る) → 出来る出来ない
-
-　Business＜やるやらない＞
-
+>考えてる事２　EngineeringとDesign  
+ Engineering → Incremental(部分を見る) → 出来る出来ない  
+  Business＜やるやらない＞  
  Design      → Iterative　(全体を見る) → わかるわからない
 
 [この辺とか→](http://blog.guildworks.jp/2014/09/19/modeling/)
 
->考えてる事２　UserとDeveloper
 
 >品質を測る・あげる手段
 
