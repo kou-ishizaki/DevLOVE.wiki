@@ -88,4 +88,4 @@
 
  『天秤を揺らし続ける』≒ 継続してやり続ける事 = **安定と確実に!!**
 
-**[ご紹介ページはコチラ]**(http://www.atmarkit.co.jp/ait/articles/1409/01/news007.html)
+[ご紹介ページはコチラ](http://www.atmarkit.co.jp/ait/articles/1409/01/news007.html)
