@@ -14,7 +14,7 @@
 
 >**考えてる事　『間』**
 
-・CommunityとComity  
+[CommunityとComity]  
   Community → Circle    → Scalable(Relation)    → Army  
   Comity    → Hierarchy → Unscalable(Diplomacy) → Navy
 
@@ -28,7 +28,7 @@
 
 >**気付き1**
 
-_**1.CommunityとComityや、EngineeringとDesignと2つの領域を越境する事が大事と感じた。（ドチラからでも）  **_  
+_**1.CommunityとComityや、EngineeringとDesignと2つの領域を越境する事が大事と感じた。（ドチラからでも）**_  
 _**2.また、全体を俯瞰して見る目がどうしても必要になると感じた。**_
 
 >**品質を測る・あげる手段**
