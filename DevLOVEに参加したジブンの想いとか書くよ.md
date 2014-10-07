@@ -12,7 +12,7 @@
 
 ・2014ギルドワークス　→　リモートワーク開始
 
->考えてる事　『間』
+>考えてる事　『間』  
 ・CommunityとComity  
   Community → Circle    → Scalable(Relation)    → Army  
   Comity    → Hierarchy → Unscalable(Diplomacy) → Navy
