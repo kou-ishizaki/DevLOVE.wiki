@@ -1,1 +1,34 @@
-Welcome to the DevLOVE wiki!
+# 俺たちの話を、聴け。 〜とあるエンジニアふたりの軌跡、1460日。〜
+
+## 2014-10-07（火）19:30 - 21:00
+
+### 前回俺の話をしてから3年経ったので、もっかい俺の話します。
+
+#### ちゃちゃきさん
+
+>仕事・コミュニティ・学びの「間」の話
+
+・コミュニティの裏方
+・2014ギルドワークス　→　リモートワークか。。。
+
+>考えてる事　『間』
+
+
+・CommunityとComity
+
+
+  Community → Circle    → Scalable(Relation)    → Army
+
+  Comity    → Hierarchy → Unscalable(Diplomacy) → Navy
+
+
+>考えてる事２　EngineeringとDesign
+
+ Engineering → Incremental(部分を見る) → 出来る出来ない
+
+　Business＜やるやらない＞
+
+ Design      → Iterative　(全体を見る) → わかるわからない
+
+
+>考えてる事２　UserとDeveloper
