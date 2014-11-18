@@ -20,7 +20,7 @@
 
 この日は違ったんです。何が違ったかというと・・・  
 
-![エビフライトライアングル](http://i.imgur.com/Jjwsc.jpg "サンプル")
+![超近距離](https://kou-ishizaki.github.io/img/AdventCalendar/No1.jpg "カヤックさん")
 
 #### 2.YOUから 『I』 に変わった瞬間
 
