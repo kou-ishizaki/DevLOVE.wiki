@@ -1,4 +1,5 @@
-はじめまして(zakky)です。広島じゃけんな人です。  
+:ghost: はじめまして(zakky)です。  
+広島じゃけんな人です。  
 今は首都圏に生息し、請負開発ながら現場でスクラムとか  
 新しいエンジニアリングへの模索を日々やってます。
 
@@ -9,7 +10,12 @@
 始まりはコチラ↓でしたwww  
 <a href="http://devlove-kamakura.doorkeeper.jp/events/7226" target="_blank">開発BAKUFU!!</a>
 
-誰に会ったかというと・・・  
+12月のとある土曜日に鎌倉に行き:train:  
+鎌倉と言えば [しらす] :fish:  
+![しらす丼](https://kou-ishizaki.github.io/img/AdventCalendar/No0.jpg "しらす丼")  
+美味しかった:rice: 
+
+そこで、、、誰に会ったかというと・・・  
 
 1番手 **市谷聡啓**さん「越境しよう！リーン開発の現場」!!  
 3番手 **上野潤一郎**さん「AWSを利用してDevとOpsの間を考える」!!  
@@ -21,6 +27,12 @@
 この日は違ったんです。何が違ったかというと・・・  
 
 ![超近距離](https://kou-ishizaki.github.io/img/AdventCalendar/No1.jpg "カヤックさん")
+
+ジブンにとっては初の **超至近距離**  
+いつもは登壇者が結構遠くに感じる会場が多かったのですが  
+この日は見ての通りすぐ近くがスクリーン。  
+しかも、畳:exclamation:   
+何か色々と驚き:exclamation::exclamation:が有ったのを覚えてます。 
 
 #### 2.YOUから 『I』 に変わった瞬間
 
