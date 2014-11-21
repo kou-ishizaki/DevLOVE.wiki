@@ -50,7 +50,7 @@
 皆さん、DevLOVEの懇親会は絶対行くのが吉です。  
 
 そして、:volcano:DeepImpactは。。。  
-**<a href="http://devlove-hiroshima.doorkeeper.jp/events/11247" target="_blank">DevLOVE広島</a>**の立ち上げ話:exclamation::exclamation: 
+**DevLOVE広島**の立ち上げ話:exclamation::exclamation: 
 
 市谷さん : [広島から来られたんですか？] :sake:  
 ジブン氏 : [はい、そうなんです]  
@@ -62,9 +62,9 @@
 :dango:気付き1  
  『知らない人が集まると、普段は決して起こらない事が起こる(きっかけになる)』  
 :dango:気付き2  
- 『初対面の人に勧められたら、根拠なんて要らないw』  
+ 『酒の席で初対面の人に勧められたらw、根拠なんて要らないww』  
 :dango:気付き3  
- 『年に1回ぐらいは、後先考えずに飛び込んでみるw』  
+ 『年に1回ぐらいは、後先考えずに飛び込んでみるwww』  
 
 この日に知り合いになった方は  
 業種とかが違っても今も  
