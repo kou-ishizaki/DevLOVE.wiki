@@ -130,7 +130,8 @@ DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" t
 
 これまた今年が初参戦となりました。  
 この規模のイベントに参加するのは初めてです。  
-しかも、運営から **<a href="http://www.slideshare.net/koutarouishizaki/devlove20142" target="_blank">登壇</a>** まで・・・  
+しかも、運営から **<a href="http://www.slideshare.net/koutarouishizaki/devlove20142" target="_blank">登壇</a>** まで参加させてもらいました!!  
+いや、本当に楽しいイベントでした。  
 
 ![DevLOVE甲子園](https://kou-ishizaki.github.io/img/AdventCalendar/DevLOVE_EAST.jpg "DevLOVE甲子園")
 
@@ -140,6 +141,11 @@ DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" t
 周りの方々と進み続ける事で、こういった場所まで  
 今年はたどり着く事が出来たと本当に感謝してます。  
 
+最近は、**<a href="http://devlove.doorkeeper.jp/events/16193" target="_blank">プレイバックDevLOVE現場甲子園</a>** へ参加。  
+
+**<a href="https://kou-ishizaki.github.io/index_DevLOVE.html#/" target="_blank">このような会</a>** でした♪♪  
+※今回は閉会担当という事で。
+
 越境する事で1つの場所にたどり着いて  
 また、越境する事でさらにその先に。  
 この1年で、**『越境は次の越境への呼び水』** という事を知りました。:dancers:  
@@ -148,6 +154,6 @@ DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" t
 
 1. DevLOVE広島で新しいチャレンジ  
 1. 新しい現場でチャレンジ  
-1. とにかくチャレンジ
+1. とにかくチャレンジ&チャレンジ
 
 11月24日まで、あと3日。。。
