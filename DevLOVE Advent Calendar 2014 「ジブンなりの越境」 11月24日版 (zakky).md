@@ -1,10 +1,15 @@
+この記事は、**<a href="http://devlove.doorkeeper.jp/events/14580" target="_blank">DevLOVE Advent Calendar 2014 「越境」</a>**  
+17日目の記事になります。  
+
+前日は、[jun116さん]
+
 :ghost: はじめまして(zakky)です。  
 :maple_leaf:広島:maple_leaf:じゃけんな人です。  
 今は首都圏:tokyo_tower:に生息し、請負開発ながら現場でスクラム:rugby_football:とか  
 新しいエンジニアリングを日々模索してます。
 
-ジブンにとって、DevLOVEで  
-ここ1年の **越境** について  
+ここ1年、ジブンがDevLOVEを通じて  
+どのような **越境** をしたか  
 書きたいとオモイマス。  
 
 #### 1.知らないところに行ってみた、そこで色んな知らない人に会った
@@ -149,13 +154,28 @@ DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" t
 
 越境する事で1つの場所にたどり着いて  
 また、越境する事でさらにその先に。  
-この1年で、**『越境は次の越境への呼び水』** という事を知りました。:dancers:  
+この1年で、**『越境は次の越境への呼び水』** という事を  
+肌で感じる日々を過ごす事が出来ました。:dancers:  
+
+今年の越境予定 :calendar:  
+
+1はお手伝いに。2,3は何かヤリマス。(広島じゃないけどww) じゅ、準備ががが・・・:skull:  
+
+1. **<a href="http://devlove.doorkeeper.jp/events/16200" target="_blank">DevLOVE現場甲子園2014 日本シリーズ編 〜東西開発現場の集結〜</a>**  
+1. **<a href="http://gbdaitokai.doorkeeper.jp/events/15289" target="_blank">合同勉強会 in 大都会岡山 -2014 Winter-</a>**  
+1. **<a href="http://bonenkaigi.doorkeeper.jp/events/16471" target="_blank">忘年会議2014</a>**  
+
 
 そんなこんなで、来年の越境は、、、  
 
-1. DevLOVE広島で新しいチャレンジ  
+1. DevLOVE広島で新しい**チャレンジ**  
    (瀬戸内エンジニアリング、アイディアソン的なモノ)  
-1. 新しい現場でチャレンジ  
-1. とにかくチャレンジ&チャレンジ
+1. 新しい現場で**チャレンジ**  
+1. とにかく**チャレンジ&チャレンジ**
 
-11月24日まで、あと3日。。。
+とりあえず、**チャレンジ**言っとけ感が漂ってますが・・・  
+越境隊員として頑張って行きたいとオモイマス。:jp:  
+
+明日は18日目 [すなだ（@orinbou）]さん  
+
+11月24日まで、あと2日。。。
