@@ -149,6 +149,9 @@ DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" t
 
 最近は、**<a href="http://devlove.doorkeeper.jp/events/16193" target="_blank">プレイバックDevLOVE現場甲子園</a>** へ参加。  
 
+> ここでも色んな人の現場のアツい話しが聞けて  
+> 越境エネルギーをチャージする事が出来ました!!
+
 **<a href="https://kou-ishizaki.github.io/index_DevLOVE.html#/" target="_blank">このような会</a>** でした♪♪  
 ※今回は閉会担当という事で。
 
@@ -159,12 +162,11 @@ DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" t
 
 今年の越境予定 :calendar:  
 
-1はお手伝いに。2,3は何かヤリマス。(広島じゃないけどww) じゅ、準備ががが・・・:skull:  
-
 1. **<a href="http://devlove.doorkeeper.jp/events/16200" target="_blank">DevLOVE現場甲子園2014 日本シリーズ編 〜東西開発現場の集結〜</a>**  
 1. **<a href="http://gbdaitokai.doorkeeper.jp/events/15289" target="_blank">合同勉強会 in 大都会岡山 -2014 Winter-</a>**  
 1. **<a href="http://bonenkaigi.doorkeeper.jp/events/16471" target="_blank">忘年会議2014</a>**  
 
+> 1はお手伝いに。2,3は何かヤリマス。(広島じゃないけどww) じゅ、準備ががが・・・:skull:  
 
 そんなこんなで、来年の越境は、、、  
 
