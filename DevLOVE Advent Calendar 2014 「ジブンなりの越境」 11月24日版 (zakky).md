@@ -138,7 +138,7 @@ YOUから **『I』** に変わった瞬間です。
 
 #### 3. いろんな境目を超え続ける
 
-DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" target="_blank">DevLOVE現場甲子園</a>**  
+DevLOVE広島の次は、**<a href="http://devlove.doorkeeper.jp/events/11792" target="_blank">DevLOVE現場甲子園2014 東日本大会</a>**  
 
 今年が初参加、かつこの規模の  
 DevLOVEイベントに参加するのも初めてです。  
