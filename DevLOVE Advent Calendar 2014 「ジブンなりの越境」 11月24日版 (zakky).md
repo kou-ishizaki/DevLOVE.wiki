@@ -176,7 +176,9 @@ DevLOVEイベントに参加するのも初めてです。
 1. **<a href="http://gbdaitokai.doorkeeper.jp/events/15289" target="_blank">合同勉強会 in 大都会岡山 -2014 Winter-</a>**  
 1. **<a href="http://bonenkaigi.doorkeeper.jp/events/16471" target="_blank">忘年会議2014</a>**  
 
-> 1はお手伝いに。2,3は何かヤリマス。(広島じゃないけどww) じゅ、準備ががが・・・:skull:  
+> 1はお手伝いに。  
+> 2,3は岡山へ越境して何かヤリマス。  
+> じゅ、準備ががが・・・:skull:  
 
 そんなこんなで、来年の越境は、、、  
 
