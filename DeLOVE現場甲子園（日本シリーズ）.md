@@ -1,3 +1,5 @@
+###  [<a href="http://devlove.doorkeeper.jp/events/16200" target="_blank">DevLOVE現場甲子園　日本シリーズとは？</a>]
+
 #### 考トラック東日本 : 市谷聡啓選手  
 
 1. ビジネスモデルを変えるか受託開発自体を捨てるか？  
