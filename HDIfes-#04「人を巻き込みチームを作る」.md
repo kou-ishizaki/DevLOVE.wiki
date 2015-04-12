@@ -1,6 +1,8 @@
 [イベントページ](https://hdifes.doorkeeper.jp/events/20712)
 
-中村さん
+中村さん  
+
+[発表資料](http://www.slideshare.net/YohNakamura/hd-ifes04-yohhatu)  
 
 >期待マネジメント(0)
 
